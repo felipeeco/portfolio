@@ -204,6 +204,10 @@
         padding-left: 3rem;
     }
 
+    .content__portfolio {
+        padding-right: 3rem;
+    }
+
     .portfolio__gallery {
         grid-template-columns: minmax(0, 1fr);
     }

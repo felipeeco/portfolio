@@ -3,7 +3,7 @@
     "Global": {
       "languages": "Languages",
       "name": "Felipe Moreno",
-      "position": "Senior Frontend Developer | React, Next.js & TypeScript",
+      "position": "Frontend Developer Senior | React, Next.js, TypeScript | Full Stack developer Python, Django, Pandas",
       "shortPosition": "Senior Frontend Developer",
       "seoDescription": "Felipe Moreno is a Senior Frontend Developer in Bogotá, Colombia, with 5+ years in banking and corporate environments, specializing in React, Next.js, and TypeScript.",
       "keywords": "Felipe Moreno, Senior Frontend Developer, React, Next.js, TypeScript, JavaScript, Bogotá, Colombia, digital banking, reusable components, REST APIs, Python, Django, CI/CD",
@@ -40,12 +40,11 @@
       "experienceTitle": "Experience",
       "experience": [
         {
-          "title": "Confidential Company",
+          "title": "Strom Power (Alfheim IT S.A.S.)",
           "startDate": "November 2025",
           "endDate": "December 11, 2026",
           "position": "Senior Frontend Developer",
           "achievements": [
-            "The company name is omitted due to confidentiality agreements.",
             "Developed and maintained internal web applications for critical business processes with React, Next.js, JavaScript, and TypeScript.",
             "Built reusable components, views, and user flows with a focus on scalability, security, performance, and maintainability.",
             "Contributed occasionally to backend development with Python and Django.",
@@ -184,9 +183,33 @@
     },
     "Portfolio": {
       "title": "Portfolio",
-      "subtitle": "A selection of my personal web projects.",
+      "personalTitle": "Personal Projects",
+      "subtitle": "Web projects I build for fun in my free time.",
       "viewProject": "View project",
-      "seoDescription": "Felipe Moreno’s personal projects include Futbol Talent, a football talent discovery platform, and PolyViewer, a bilingual prediction market dashboard.",
+      "seoDescription": "Explore Felipe Moreno’s personal web projects and professional frontend work at Strom Power, Indra, Endava, and Sophos Solutions.",
+      "professional": {
+        "title": "Professional Experience",
+        "subtitle": "Frontend work in energy and financial services, with screenshots of public company and client websites.",
+        "screenshot": "Screenshot of the {name} website",
+        "clientSite": "Visit {client}",
+        "strom": {
+          "role": "Senior Frontend Developer · Alfheim IT S.A.S.",
+          "description": "Built reusable components and workflows for internal web applications with Next.js, React, and TypeScript, integrating them with internal services.",
+          "companySite": "Strom Power official site"
+        },
+        "indra": {
+          "description": "Developed and maintained frontend features for digital banking using JavaScript, Web Components, and CELLS.",
+          "companySite": "Indra official site"
+        },
+        "endava": {
+          "description": "Built a customer management platform for Coign with React, Redux, and React Router.",
+          "companySite": "Endava official site"
+        },
+        "sophos": {
+          "description": "Built an Angular and TypeScript application that automated credit limit assignments for Tuya.",
+          "companySite": "GFT Colombia (formerly Sophos Solutions)"
+        }
+      },
       "description": "My passion lies in bringing captivating and user-friendly digital experiences to life. As a frontend developer, my focus is on creating interactive and responsive interfaces that combine technical skills with engaging design. My portfolio reflects my commitment to excellence in web development, highlighting projects where creativity meets functionality to deliver memorable web experiences. From implementing responsive designs to optimizing performance, my goal is to use the latest technologies and standards to drive impactful and immersive projects that delight users and solve challenges effectively.",
       "items": [
         {

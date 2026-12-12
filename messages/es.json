@@ -3,7 +3,7 @@
     "Global": {
       "languages": "Idiomas",
       "name": "Felipe Moreno",
-      "position": "Desarrollador Frontend Senior | React, Next.js y TypeScript",
+      "position": "Desarrollador Frontend Senior | React, Next.js y TypeScript | Full Stack con Python, Django y Pandas",
       "shortPosition": "Desarrollador Frontend Senior",
       "seoDescription": "Felipe Moreno es desarrollador frontend senior en Bogotá, Colombia, con más de 5 años en banca y entornos corporativos. Se especializa en React, Next.js y TypeScript.",
       "keywords": "Felipe Moreno, Desarrollador Frontend Senior, React, Next.js, TypeScript, JavaScript, Bogotá, Colombia, banca digital, componentes reutilizables, APIs REST, Python, Django, CI/CD",
@@ -40,12 +40,11 @@
       "experienceTitle": "Experiencia",
       "experience": [
         {
-          "title": "Empresa confidencial",
+          "title": "Strom Power (Alfheim IT S.A.S.)",
           "startDate": "noviembre de 2025",
           "endDate": "11 de diciembre de 2026",
           "position": "Desarrollador Frontend Senior",
           "achievements": [
-            "El nombre de la empresa se omite por acuerdos de confidencialidad.",
             "Desarrollé y mantuve aplicaciones web internas para procesos de negocio críticos con React, Next.js, JavaScript y TypeScript.",
             "Creé componentes reutilizables, vistas y flujos de usuario con foco en la escalabilidad, la seguridad, el rendimiento y la mantenibilidad.",
             "Contribuí ocasionalmente al desarrollo backend con Python y Django.",
@@ -184,9 +183,33 @@
     },
     "Portfolio": {
       "title": "Portafolio",
-      "subtitle": "Una selección de mis proyectos web personales.",
+      "personalTitle": "Proyectos personales",
+      "subtitle": "Proyectos web que desarrollo por diversión en mi tiempo libre.",
       "viewProject": "Ver proyecto",
-      "seoDescription": "Entre los proyectos personales de Felipe Moreno están Futbol Talent, una plataforma para descubrir talento futbolístico, y PolyViewer, un panel bilingüe de mercados de predicción.",
+      "seoDescription": "Explora los proyectos web personales de Felipe Moreno y su experiencia en desarrollo frontend en Strom Power, Indra, Endava y Sophos Solutions.",
+      "professional": {
+        "title": "Experiencia profesional",
+        "subtitle": "Trabajo frontend en energía y servicios financieros, con capturas de sitios web públicos de empleadores y clientes.",
+        "screenshot": "Captura del sitio web de {name}",
+        "clientSite": "Visitar {client}",
+        "strom": {
+          "role": "Desarrollador Frontend Senior · Alfheim IT S.A.S.",
+          "description": "Creé componentes reutilizables y flujos de trabajo para aplicaciones web internas con Next.js, React y TypeScript, y los integré con servicios internos.",
+          "companySite": "Sitio oficial de Strom Power"
+        },
+        "indra": {
+          "description": "Desarrollé y mantuve funcionalidades frontend de banca digital con JavaScript, componentes web y CELLS.",
+          "companySite": "Sitio oficial de Indra"
+        },
+        "endava": {
+          "description": "Desarrollé una plataforma de gestión de clientes para Coign con React, Redux y React Router.",
+          "companySite": "Sitio oficial de Endava"
+        },
+        "sophos": {
+          "description": "Desarrollé una aplicación con Angular y TypeScript para automatizar la asignación de cupos de crédito de Tuya.",
+          "companySite": "GFT Colombia (antes Sophos Solutions)"
+        }
+      },
       "description": "Mi pasión radica en dar vida a experiencias digitales cautivadoras y amigables para el usuario. Como desarrollador frontend, mi enfoque se centra en la creación de interfaces interactivas y receptivas que combinen habilidades técnicas con un diseño atractivo. Mi cartera refleja mi compromiso con la excelencia en el desarrollo web, destacando proyectos donde la creatividad se une a la funcionalidad para ofrecer experiencias web memorables. Desde la implementación de diseños responsivos hasta la optimización del rendimiento, mi objetivo es utilizar las últimas tecnologías y estándares para impulsar proyectos impactantes y envolventes que deleiten a los usuarios y resuelvan desafíos de manera efectiva.",
       "items": [
         {
