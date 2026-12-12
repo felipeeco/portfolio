@@ -340,6 +340,7 @@ body {
 .about__personal-info {
     display: flex;
     flex-direction: column;
+    gap: 1rem;
     width: 100%;
     margin-bottom: 2.5rem;
 }
@@ -417,16 +418,15 @@ body {
 
 .timelines__timeline {
     width: 100%;
-    display: flex;
-    flex-direction: row;
+    display: grid;
+    grid-template-columns: clamp(10.5rem, 22%, 14rem) 1px minmax(0, 1fr);
+    column-gap: clamp(1rem, 2vw, 2rem);
     margin-bottom: 1.5rem;
-    position: relative;
 }
 
 .timeline__header {
     text-align: right;
-    padding-right: 2.5rem;
-    min-width: 10rem;   
+    overflow-wrap: anywhere;
 }
 
 .timeline__year {
@@ -441,7 +441,6 @@ body {
     font-weight: bold;
     display: block;
     line-height: 1.3;
-    width: 9.5rem;
 }
 
 .timeline__company {
@@ -452,8 +451,6 @@ body {
 }
 
 .timeline__description {
-    width: 70%;
-    padding-left: 1.2rem;
     padding-right: 1.5rem;
 }
 
@@ -484,15 +481,12 @@ body {
 
 .timeline__divider {
     background-color: var(--icon-color);
-    bottom: -1.8rem;
-    left: 11rem;
-    position: absolute;    
-    top: 0;
-    width: 1px;
+    margin-bottom: -1.5rem;
+    position: relative;
 }
 
 .timeline__divider--last {
-    bottom: 0;
+    margin-bottom: 0;
 }
 
 .timeline__divider::before {
@@ -701,6 +695,12 @@ body {
     font-size: 1.2rem;
 }
 
+.gallery__description {
+    margin-top: 0.6rem;
+    font-size: 1.3rem;
+    line-height: 1.6;
+}
+
 .gallery__icon {
     display: flex;
     flex: 0 0 auto;
@@ -791,8 +791,6 @@ body {
 .knowledges__container > ul > li > strong {
   color: var(--secondary-color);
   font-weight: 700;
-  margin-right: 0.4rem;
-  white-space: nowrap;
 }
 
 /* Hover effect */

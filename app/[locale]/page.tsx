@@ -56,6 +56,7 @@ export default async function Home() {
 
       <section className="about__personal-info">
         <p className="personal-info__description">{t("About.description")}</p>
+        <p className="personal-info__description">{t("About.approach")}</p>
       </section>
 
       <section className="experience__knowledges">
@@ -68,7 +69,7 @@ export default async function Home() {
           <ul className="knowledges__list">
             {technicalSkills.map((skill) => (
               <li className="knowledges__item" key={skill.label}>
-                <strong className="knowledges__label">{skill.label}:</strong>
+                <strong className="knowledges__label">{skill.label}:</strong>{" "}
                 {skill.value}
               </li>
             ))}

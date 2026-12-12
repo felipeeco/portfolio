@@ -3,32 +3,37 @@
     "Global": {
       "languages": "Idiomas",
       "name": "Felipe Moreno",
-      "position": "Desarrollador Frontend Senior | React, Next.js y TypeScript | Full Stack con Python, Django y Pandas",
+      "position": "Desarrollador Frontend Senior | React, Next.js y TypeScript",
       "shortPosition": "Desarrollador Frontend Senior",
-      "seoDescription": "Felipe Moreno es Desarrollador Frontend Senior en Bogotá, Colombia, con más de 5 años de experiencia en React, Next.js y TypeScript, y experiencia Full Stack con Python y Django.",
-      "keywords": "Felipe Moreno, Desarrollador Frontend Senior, Senior Frontend Developer Colombia, Desarrollador React Bogotá, Desarrollador Next.js, Desarrollador TypeScript, Ingeniero Frontend, Desarrollo web frontend, Arquitectura frontend, Aplicaciones web escalables, Desarrollador Full Stack Python Django, React, Next.js, TypeScript, JavaScript, Python, Django, APIs REST, PostgreSQL, banca digital, CI/CD",
-      "expertise": "desarrollo frontend, React, Next.js, TypeScript, JavaScript, arquitectura frontend, aplicaciones web escalables, Python, Django, APIs REST, PostgreSQL, banca digital, pruebas de software, CI/CD",
+      "seoDescription": "Felipe Moreno es desarrollador frontend senior en Bogotá, Colombia, con más de 5 años en banca y entornos corporativos. Se especializa en React, Next.js y TypeScript.",
+      "keywords": "Felipe Moreno, Desarrollador Frontend Senior, React, Next.js, TypeScript, JavaScript, Bogotá, Colombia, banca digital, componentes reutilizables, APIs REST, Python, Django, CI/CD",
+      "expertise": "desarrollo frontend, React, Next.js, TypeScript, JavaScript, componentes reutilizables, flujos de usuario, integración de APIs REST, componentes web, Python, Django, banca digital, pruebas de software, CI/CD",
       "profilePhotoAlt": "Retrato de Felipe Moreno",
       "linkedinLabel": "Felipe Moreno en LinkedIn",
       "githubLabel": "Felipe Moreno en GitHub"
     },
     "About": {
       "title": "Sobre mí",
-      "description": "Soy Desarrollador Frontend Senior en Bogotá, Colombia, con más de 5 años de experiencia profesional creando aplicaciones web para entornos bancarios y corporativos. Me especializo en JavaScript, React, Next.js y TypeScript. En mi cargo actual lidero responsabilidades de frontend y también contribuyo al desarrollo Full Stack con Python y Django, trabajando en vistas, servicios, configuraciones, lógica de negocio e integración de APIs REST. También tengo experiencia con Node.js, Prisma ORM, PostgreSQL, Git, Docker y CI/CD.",
+      "description": "Soy desarrollador frontend senior en Bogotá, Colombia, con más de cinco años de experiencia profesional en banca y entornos corporativos. En mi último cargo usé JavaScript, React, Next.js y TypeScript para crear componentes reutilizables y flujos de usuario, integrar APIs REST y aclarar requisitos de negocio con equipos internos. También tengo cerca de un año de experiencia en backend con Python y Django.",
+      "approach": "Soy profesional en Mercadeo y Publicidad del Politécnico Grancolombiano. Esa formación me ayuda a traducir requisitos de negocio en flujos de usuario. En una herramienta interna de análisis de datos, apliqué la perspectiva de un Forward Deployed Engineer al aclarar requisitos con los equipos internos y la de un Product Engineer al construir el flujo completo. Desarrollé el frontend y el backend, integré datos mediante una API, creé tablas y gráficos con filtros y validé un flujo de usuario con una prueba de extremo a extremo.",
       "titleOne": "Sobre",
       "titleTwo": "mí",
       "technicalSkillsTitle": "Habilidades técnicas",
       "technicalSkills": [
         {
           "label": "Frontend",
-          "value": "JavaScript, TypeScript, HTML5, CSS3, Next.js, React, Redux, React Router"
+          "value": "JavaScript, TypeScript, HTML5, CSS3, Next.js, React, Redux, React Router, Web Components"
         },
         {
           "label": "Backend y datos",
-          "value": "Python, Django, Next.js Full Stack, Node.js, APIs REST, Prisma ORM, PostgreSQL"
+          "value": "Python, Django, Pandas, Node.js, APIs REST, Prisma ORM, PostgreSQL"
         },
         {
-          "label": "Herramientas y metodologías",
+          "label": "Pruebas",
+          "value": "Jest, Jasmine, Chai, Cucumber, Playwright"
+        },
+        {
+          "label": "Herramientas y entrega de software",
           "value": "Git, GitHub Enterprise, Jenkins, Docker, Gitflow, Scrum, CI/CD, Claude Code, OpenAI Codex"
         }
       ],
@@ -36,21 +41,21 @@
       "experience": [
         {
           "title": "Empresa confidencial",
-          "startDate": "noviembre 2025",
-          "endDate": "actualidad",
-          "position": "Desarrollador Frontend Senior / Desarrollador Full Stack",
+          "startDate": "noviembre de 2025",
+          "endDate": "11 de diciembre de 2026",
+          "position": "Desarrollador Frontend Senior",
           "achievements": [
             "El nombre de la empresa se omite por acuerdos de confidencialidad.",
-            "Desarrollo y mantenimiento de aplicaciones web internas de alta complejidad con Next.js, React, JavaScript y TypeScript para procesos de negocio críticos.",
-            "Construcción de componentes reutilizables, vistas y flujos de usuario con enfoque en escalabilidad, seguridad, rendimiento y mantenibilidad.",
-            "Participación ocasional en backend con Python y Django, implementando y manteniendo vistas, servicios, configuraciones y lógica de negocio.",
-            "Integración del frontend con servicios internos y APIs REST, colaborando con equipos multidisciplinarios mediante revisión de código, Git y procesos CI/CD."
+            "Desarrollé y mantuve aplicaciones web internas para procesos de negocio críticos con React, Next.js, JavaScript y TypeScript.",
+            "Creé componentes reutilizables, vistas y flujos de usuario con foco en la escalabilidad, la seguridad, el rendimiento y la mantenibilidad.",
+            "Contribuí ocasionalmente al desarrollo backend con Python y Django.",
+            "Integré APIs REST y servicios internos, y colaboré con equipos multidisciplinarios mediante revisiones de código, Git y CI/CD."
           ]
         },
         {
           "title": "Indra",
-          "startDate": "junio 2023",
-          "endDate": "noviembre 2025",
+          "startDate": "junio de 2023",
+          "endDate": "noviembre de 2025",
           "position": "Desarrollador Frontend",
           "achievements": [
             "Desarrollo y mantenimiento de funcionalidades frontend para productos de banca digital utilizando JavaScript, componentes web y CELLS.",
@@ -61,8 +66,8 @@
         },
         {
           "title": "Endava",
-          "startDate": "marzo 2022",
-          "endDate": "marzo 2023",
+          "startDate": "marzo de 2022",
+          "endDate": "marzo de 2023",
           "position": "Desarrollador Frontend",
           "achievements": [
             "Desarrollo de una plataforma de gestión de clientes para CoignCard con JavaScript, React, Redux y React Router, enfocada en una experiencia de usuario clara y mantenible."
@@ -70,8 +75,8 @@
         },
         {
           "title": "Sophos Solutions",
-          "startDate": "abril 2021",
-          "endDate": "marzo 2022",
+          "startDate": "abril de 2021",
+          "endDate": "marzo de 2022",
           "position": "Desarrollador Frontend",
           "achievements": [
             "Desarrollo de una aplicación web para la asignación automática de cupos de crédito de Tuya S.A., utilizando TypeScript, Angular, HTML5 y CSS3."
@@ -86,7 +91,7 @@
         },
         {
           "name": "Inglés",
-          "level": "Profesional"
+          "level": "B2 (MCER)"
         }
       ],
       "contactTitle": "Contacto",
@@ -179,22 +184,24 @@
     },
     "Portfolio": {
       "title": "Portafolio",
-      "subtitle": "Proyectos de fin de semana, solo por diversión, sin uso comercial.",
+      "subtitle": "Una selección de mis proyectos web personales.",
       "viewProject": "Ver proyecto",
-      "seoDescription": "Portafolio de Felipe Moreno, Desarrollador Frontend Senior especializado en React, Next.js y TypeScript. Proyectos web con foco en usabilidad, rendimiento y código mantenible.",
+      "seoDescription": "Entre los proyectos personales de Felipe Moreno están Futbol Talent, una plataforma para descubrir talento futbolístico, y PolyViewer, un panel bilingüe de mercados de predicción.",
       "description": "Mi pasión radica en dar vida a experiencias digitales cautivadoras y amigables para el usuario. Como desarrollador frontend, mi enfoque se centra en la creación de interfaces interactivas y receptivas que combinen habilidades técnicas con un diseño atractivo. Mi cartera refleja mi compromiso con la excelencia en el desarrollo web, destacando proyectos donde la creatividad se une a la funcionalidad para ofrecer experiencias web memorables. Desde la implementación de diseños responsivos hasta la optimización del rendimiento, mi objetivo es utilizar las últimas tecnologías y estándares para impulsar proyectos impactantes y envolventes que deleiten a los usuarios y resuelvan desafíos de manera efectiva.",
       "items": [
         {
           "imageUrl": "/img/portfolio/futbol-talent.png",
           "link": "https://futbol-talent.vercel.app",
           "category": "Aplicación web",
-          "company": "Futbol Talent"
+          "company": "Futbol Talent",
+          "description": "Plataforma para crear perfiles de futbolistas y descubrir talento, desarrollada con Next.js, Prisma y PostgreSQL."
         },
         {
           "imageUrl": "/img/portfolio/polyviewer.png",
           "link": "https://polyviewer.vercel.app",
           "category": "Aplicación web",
-          "company": "PolyViewer"
+          "company": "PolyViewer",
+          "description": "Panel bilingüe que usa las APIs públicas de Polymarket para buscar y filtrar mercados de predicción y mostrar sus probabilidades."
         }
       ]
     }

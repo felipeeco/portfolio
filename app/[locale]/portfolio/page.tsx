@@ -29,6 +29,7 @@ interface Item {
   link: string;
   category: string;
   company: string;
+  description: string;
 }
 
 export default async function PortfolioPage() {
@@ -46,14 +47,15 @@ export default async function PortfolioPage() {
         className="portfolio__gallery"
         aria-label={t("Portfolio.title")}
       >
-        {items.map((item) => (
-          <figure className="gallery__item" key={item.company}>
+        {items.map((item, index) => (
+          <article className="gallery__item" key={item.company}>
             <a
               href={item.link}
               className="gallery__link"
               target="_blank"
               rel="noreferrer"
               aria-label={`${t("Portfolio.viewProject")}: ${item.company}`}
+              aria-describedby={`project-description-${index}`}
             >
               <div className="gallery__container-image">
                 <Image
@@ -65,17 +67,20 @@ export default async function PortfolioPage() {
                 />
               </div>
 
-              <figcaption className="gallery__caption">
+              <div className="gallery__caption">
                 <div className="gallery__project">
                   <h3 className="gallery__title">{item.company}</h3>
                   <span className="gallery__category">{item.category}</span>
+                  <p className="gallery__description" id={`project-description-${index}`}>
+                    {item.description}
+                  </p>
                 </div>
                 <span className="gallery__icon" aria-hidden="true">
                   <i className="fa-solid fa-arrow-up-right-from-square" />
                 </span>
-              </figcaption>
+              </div>
             </a>
-          </figure>
+          </article>
         ))}
       </section>
     </article>

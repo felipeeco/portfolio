@@ -3,32 +3,37 @@
     "Global": {
       "languages": "Languages",
       "name": "Felipe Moreno",
-      "position": "Senior Frontend Developer | React, Next.js & TypeScript | Full Stack with Python, Django & Pandas",
+      "position": "Senior Frontend Developer | React, Next.js & TypeScript",
       "shortPosition": "Senior Frontend Developer",
-      "seoDescription": "Felipe Moreno is a Senior Frontend Developer based in Bogotá, Colombia, with 5+ years of experience in React, Next.js, and TypeScript, plus Full Stack experience with Python and Django.",
-      "keywords": "Felipe Moreno, Senior Frontend Developer, Senior Frontend Engineer Colombia, React Developer Bogotá, Next.js Developer, TypeScript Developer, Frontend Engineer, Frontend development, Frontend architecture, Scalable web applications, Python Django Full Stack Developer, React, Next.js, TypeScript, JavaScript, Python, Django, REST APIs, PostgreSQL, digital banking, CI/CD",
-      "expertise": "frontend development, React, Next.js, TypeScript, JavaScript, frontend architecture, scalable web applications, Python, Django, REST APIs, PostgreSQL, digital banking, software testing, CI/CD",
+      "seoDescription": "Felipe Moreno is a Senior Frontend Developer in Bogotá, Colombia, with 5+ years in banking and corporate environments, specializing in React, Next.js, and TypeScript.",
+      "keywords": "Felipe Moreno, Senior Frontend Developer, React, Next.js, TypeScript, JavaScript, Bogotá, Colombia, digital banking, reusable components, REST APIs, Python, Django, CI/CD",
+      "expertise": "frontend development, React, Next.js, TypeScript, JavaScript, reusable components, user flows, REST API integration, Web Components, Python, Django, digital banking, software testing, CI/CD",
       "profilePhotoAlt": "Portrait of Felipe Moreno",
       "linkedinLabel": "Felipe Moreno on LinkedIn",
       "githubLabel": "Felipe Moreno on GitHub"
     },
     "About": {
       "title": "About Me",
-      "description": "I am a Senior Frontend Developer based in Bogotá, Colombia, with more than 5 years of professional experience building web applications for banking and corporate environments. I specialize in JavaScript, React, Next.js, and TypeScript. In my current role, I lead frontend responsibilities and also contribute to Full Stack development with Python and Django, working on views, services, configuration, business logic, and REST API integrations. I also have experience with Node.js, Prisma ORM, PostgreSQL, Git, Docker, and CI/CD.",
+      "description": "I’m a Senior Frontend Developer based in Bogotá, Colombia, with more than five years of professional experience in banking and corporate environments. In my last role, I used JavaScript, React, Next.js, and TypeScript to build reusable components and user flows, integrate REST APIs, and clarify business requirements with internal teams. I also have about a year of backend experience with Python and Django.",
+      "approach": "My degree in Marketing and Advertising from Politécnico Grancolombiano helps me connect business requirements to user flows. For an internal data analysis tool, I took a Forward Deployed Engineer approach to clarifying requirements directly with internal teams and a Product Engineer approach to building the full workflow. I built the frontend and backend, integrated data through an API, created filterable tables and charts, and validated a user flow with an end-to-end test.",
       "titleOne": "About",
       "titleTwo": "Me",
       "technicalSkillsTitle": "Technical Skills",
       "technicalSkills": [
         {
           "label": "Frontend",
-          "value": "JavaScript, TypeScript, HTML5, CSS3, Next.js, React, Redux, React Router"
+          "value": "JavaScript, TypeScript, HTML5, CSS3, Next.js, React, Redux, React Router, Web Components"
         },
         {
           "label": "Backend & data",
-          "value": "Python, Django, Next.js Full Stack, Node.js, REST APIs, Prisma ORM, PostgreSQL"
+          "value": "Python, Django, Pandas, Node.js, REST APIs, Prisma ORM, PostgreSQL"
         },
         {
-          "label": "Tools & methodologies",
+          "label": "Testing",
+          "value": "Jest, Jasmine, Chai, Cucumber, Playwright"
+        },
+        {
+          "label": "Tools & delivery",
           "value": "Git, GitHub Enterprise, Jenkins, Docker, Gitflow, Scrum, CI/CD, Claude Code, OpenAI Codex"
         }
       ],
@@ -37,14 +42,14 @@
         {
           "title": "Confidential Company",
           "startDate": "November 2025",
-          "endDate": "Present",
-          "position": "Senior Frontend / Full Stack Developer",
+          "endDate": "December 11, 2026",
+          "position": "Senior Frontend Developer",
           "achievements": [
             "The company name is omitted due to confidentiality agreements.",
-            "Develop and maintain highly complex internal web applications with Next.js, React, JavaScript, and TypeScript for critical business processes.",
-            "Build reusable components, views, and user flows with a focus on scalability, security, performance, and long-term maintainability.",
-            "Contribute occasionally to backend development with Python and Django, implementing and maintaining views, services, configurations, and business logic.",
-            "Integrate the frontend with internal services and REST APIs, collaborating with cross-functional teams through code reviews, Git, and CI/CD processes."
+            "Developed and maintained internal web applications for critical business processes with React, Next.js, JavaScript, and TypeScript.",
+            "Built reusable components, views, and user flows with a focus on scalability, security, performance, and maintainability.",
+            "Contributed occasionally to backend development with Python and Django.",
+            "Integrated REST APIs and internal services, and collaborated with cross-functional teams through code reviews, Git, and CI/CD."
           ]
         },
         {
@@ -86,7 +91,7 @@
         },
         {
           "name": "English",
-          "level": "Professional"
+          "level": "B2 (CEFR)"
         }
       ],
       "contactTitle": "Contact",
@@ -179,22 +184,24 @@
     },
     "Portfolio": {
       "title": "Portfolio",
-      "subtitle": "Weekend projects for fun only (no commercial use).",
+      "subtitle": "A selection of my personal web projects.",
       "viewProject": "View project",
-      "seoDescription": "Portfolio of Felipe Moreno, a Senior Frontend Developer specializing in React, Next.js, and TypeScript. Web projects focused on usability, performance, and maintainable code.",
+      "seoDescription": "Felipe Moreno’s personal projects include Futbol Talent, a football talent discovery platform, and PolyViewer, a bilingual prediction market dashboard.",
       "description": "My passion lies in bringing captivating and user-friendly digital experiences to life. As a frontend developer, my focus is on creating interactive and responsive interfaces that combine technical skills with engaging design. My portfolio reflects my commitment to excellence in web development, highlighting projects where creativity meets functionality to deliver memorable web experiences. From implementing responsive designs to optimizing performance, my goal is to use the latest technologies and standards to drive impactful and immersive projects that delight users and solve challenges effectively.",
       "items": [
         {
           "imageUrl": "/img/portfolio/futbol-talent.png",
           "link": "https://futbol-talent.vercel.app",
           "category": "Web Application",
-          "company": "Futbol Talent"
+          "company": "Futbol Talent",
+          "description": "A platform for creating football player profiles and discovering talent, built with Next.js, Prisma, and PostgreSQL."
         },
         {
           "imageUrl": "/img/portfolio/polyviewer.png",
           "link": "https://polyviewer.vercel.app",
           "category": "Web Application",
-          "company": "PolyViewer"
+          "company": "PolyViewer",
+          "description": "A bilingual prediction market dashboard that uses Polymarket’s public APIs to search and filter markets and display probabilities."
         }
       ]
     }
