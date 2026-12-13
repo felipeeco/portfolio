@@ -23,6 +23,7 @@ interface Experience {
   startDate: string;
   endDate: string;
   position: string;
+  localCompanyName?: string;
   achievements: string[];
 }
 
@@ -98,6 +99,7 @@ export default async function Home() {
               />
               <div className="timeline__description">
                 <h3 className="timeline__title">{experience.position}</h3>
+                {experience.localCompanyName && <p>{experience.localCompanyName}</p>}
                 <ul>
                   {experience.achievements.map((achievement) => (
                     <li key={achievement}>{achievement}</li>

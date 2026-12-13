@@ -40,10 +40,11 @@
       "experienceTitle": "Experiencia",
       "experience": [
         {
-          "title": "Strom Power (Alfheim IT S.A.S.)",
+          "title": "Strom Power",
           "startDate": "noviembre de 2025",
           "endDate": "11 de diciembre de 2026",
           "position": "Desarrollador Frontend Senior",
+          "localCompanyName": "Nombre local en Colombia: ALFHEIM IT S.A.S.",
           "achievements": [
             "Desarrollé y mantuve aplicaciones web internas para procesos de negocio críticos con React, Next.js, JavaScript y TypeScript.",
             "Creé componentes reutilizables, vistas y flujos de usuario con foco en la escalabilidad, la seguridad, el rendimiento y la mantenibilidad.",
@@ -193,8 +194,8 @@
         "screenshot": "Captura del sitio web de {name}",
         "clientSite": "Visitar {client}",
         "strom": {
-          "role": "Desarrollador Frontend Senior · Alfheim IT S.A.S.",
-          "description": "Creé componentes reutilizables y flujos de trabajo para aplicaciones web internas con Next.js, React y TypeScript, y los integré con servicios internos.",
+          "role": "Desarrollador Frontend Senior",
+          "description": "Creé componentes reutilizables y flujos de trabajo para aplicaciones web internas con Next.js, React y TypeScript, y los integré con servicios internos. Nombre local en Colombia: ALFHEIM IT S.A.S.",
           "companySite": "Sitio oficial de Strom Power"
         },
         "indra": {
